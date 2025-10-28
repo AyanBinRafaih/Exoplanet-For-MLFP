@@ -4,7 +4,7 @@ This repository contains additional information to the paper [Detecting False Po
 
 1. **Dataset**: The Kepler dataset of derived planetary parameters. This is useful to capture a large proportion of the information to detect exoplanets as _CANDIDATES_ or _FALSE POSITIVES_, using very fast run times and upto 90% accuracy.
 
-2. **Model Architectures**: All the models used in the paper: Random Forest Classifier, Random Forest Regressor, Logistic Regression, Convolutional Neural Networks and Support Vector Machines. Respective Hyper-parameter tuning is included in each of the model files and optimal models are used for final evaluation.
+2. **Model Architectures**: All the models used in the paper: Random Forest Classifier, Logistic Regression, Convolutional Neural Networks and Support Vector Machines. Respective Hyper-parameter tuning is included in each of the model files and optimal models are used for final evaluation.
 
 ## Installing Dependencies/Packages
 
